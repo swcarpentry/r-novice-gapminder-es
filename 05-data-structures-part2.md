@@ -659,12 +659,12 @@ gapminder[sample(nrow(gapminder), 5), ]
 ```
 
 ``` output
-            country year      pop continent lifeExp gdpPercap
-370   Cote d'Ivoire 1997 14625967    Africa  47.991  1786.265
-399  Czech Republic 1962  9620282    Europe  69.900 10136.867
-1088    Netherlands 1987 14665278    Europe  76.830 23651.324
-1582         Turkey 1997 63047647    Europe  68.835  6601.430
-920      Madagascar 1987 10568642    Africa  49.350  1155.442
+     country year       pop continent lifeExp gdpPercap
+871  Lebanon 1982   3086876      Asia  66.983 7640.5195
+698    India 1957 409000000      Asia  40.249  590.0620
+1287  Rwanda 1962   3051242    Africa  43.000  597.4731
+643    Haiti 1982   5198399  Americas  51.461 2011.1595
+1541    Togo 1972   2056351    Africa  49.759 1649.6602
 ```
 
 :::::::::::::::::::::::::
