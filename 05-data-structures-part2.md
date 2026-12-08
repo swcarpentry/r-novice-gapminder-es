@@ -659,12 +659,12 @@ gapminder[sample(nrow(gapminder), 5), ]
 ```
 
 ``` output
-         country year      pop continent lifeExp  gdpPercap
-129        Benin 1992  4981671    Africa  53.919  1191.2077
-1266     Reunion 1977   492095    Africa  67.064  4319.8041
-577        Ghana 1952  5581001    Africa  43.149   911.2989
-1086 Netherlands 1977 13852989    Europe  75.240 21209.0592
-1211        Peru 2002 26769436  Americas  69.906  5909.0201
+                    country year      pop continent lifeExp  gdpPercap
+1598         United Kingdom 1957 51430000    Europe  70.420 11283.1779
+351              Costa Rica 1962  1345187  Americas  62.842  3460.9370
+145  Bosnia and Herzegovina 1952  2791000    Europe  53.820   973.5332
+773                   Italy 1972 54365564    Europe  72.190 12269.2738
+1098            New Zealand 1977  3164900   Oceania  72.220 16233.7177
 ```
 
 :::::::::::::::::::::::::

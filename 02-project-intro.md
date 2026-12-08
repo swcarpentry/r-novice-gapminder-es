@@ -210,7 +210,7 @@ ls -lh data/gapminder-FiveYearData.csv
 ```
 
 ``` output
--rw-r--r-- 1 runner runner 80K Dec  1 00:47 data/gapminder-FiveYearData.csv
+-rw-r--r-- 1 root root 80K Dec  8 00:05 data/gapminder-FiveYearData.csv
 ```
 
 El tamaño del archivo es 80K.
